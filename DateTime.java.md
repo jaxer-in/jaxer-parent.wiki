@@ -1,0 +1,24 @@
+# Useful keys
+
+- **G** &mdash; Era designator :AD
+- **y** &mdash; Year :1996; 96
+- **Y** &mdash; Week year :2009; 09
+- **M** &mdash; Month in year :July; Jul; 07
+- **w** &mdash; Week in year :27
+- **W** &mdash; Week in month :2
+- **D** &mdash; Day in year :189
+- **d** &mdash; Day in month :10
+- **F** &mdash; Day of week in month :2
+- **E** &mdash; Day name in week :Tuesday; Tue
+- **u** &mdash; Day number of week :(1 = Monday, …, 7 = Sunday)	1
+- **a** &mdash; Am/pm marker PM
+- **H** &mdash; Hour in day (0-23), 0
+- **k** &mdash; Hour in day (1-24), 24
+- **K** &mdash; Hour in am/pm (0-11), 0
+- **h** &mdash; Hour in am/pm (1-12), 12
+- **m** &mdash; Minute in hour, 30
+- **s** &mdash; Second in minute, 55
+- **S** &mdash; Millisecond, 978
+- **z** &mdash; Time zone, Pacific Standard Time, PST, GMT-08:00
+- **Z** &mdash; Time zone, -0800
+- **X** &mdash; Time zone, -08, -0800, -08:00
